@@ -1,16 +1,33 @@
-# to_do
+# Flutter To-Do CRUD App (Hive)
 
-A new Flutter project.
+A simple To-Do List mobile application built using Flutter with full CRUD operations and local data persistence using Hive.
 
-## Getting Started
+## Features
+- Create new tasks
+- Read and display saved tasks
+- Update (edit) existing tasks
+- Mark tasks as completed
+- Delete tasks
+- Clean and user-friendly UI
 
-This project is a starting point for a Flutter application.
+## Local Storage
+- Hive is used for local data persistence
+- Tasks remain saved after closing and reopening the app
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies Used
+- Flutter
+- Dart
+- Hive
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Notes
+- No user authentication
+- No cloud database
+- Focused on core CRUD functionality
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run
+1. Clone the repository
+2. Run `flutter pub get`
+3. Run the app using `flutter run`
+
+## Use Case
+This project is suitable for demonstrating basic CRUD operations with local storage in Flutter.
